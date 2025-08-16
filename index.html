@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Blood Donor Survey Form</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>  
+
+  <body>
+    <h1 id="title">Blood Donor Survey Form</h1>
+    <p id="description">Complete the fields below to join our database of potential blood donors. We may contact you if a matching blood type is needed in your area.</p>
+    <form action="#" method="post" id="survey-form">
+      <fieldset>
+       <label for="name" id="name-label">Full Name: <input id="name" type="text" placeholder="Enter your full name" required ></label>
+
+      <label for="email" id="email-label">Email Address: <input id="email" type="email" placeholder="Enter your email address" required ></label>
+
+      <label for="number" id="number-label">Age (Years): <input id="number" type="number" min="16" max="110" placeholder="Select or type your age" required></label>
+
+    <label for="country">Where are you from? 
+      <input id="country" type="text" placeholder="Enter your country/city" required>
+    </label>
+
+    <label>Blood Type:</label>
+    <div class="blood-types">
+      <label><input type="radio" name="blood_type" value="A+" required>A+</label>
+      <label><input type="radio" name="blood_type" value="A-">A-</label>
+      <label><input type="radio" name="blood_type" value="B+">B+</label>
+      <label><input type="radio" name="blood_type" value="B-">B-</label>
+      <label><input type="radio" name="blood_type" value="AB+">AB+</label>
+      <label><input type="radio" name="blood_type" value="AB-">AB-</label>
+      <label><input type="radio" name="blood_type" value="O+">O+</label>
+      <label><input type="radio" name="blood_type" value="O-">O-</label>
+     </div> 
+
+      <label for="dropdown" class="dropdown"> Have you donated blood before? 
+      <select id="dropdown" name="donated_before" required>
+        <option value="">(select one)</option>
+        <option value="yes">Yes </option>
+      <option value="no">No </option>
+      </select>
+      </label>
+
+      <label for="comments">Health conditions or other relevant information:
+        <textarea id="comments" name="comments" rows="4" cols="30" placeholder="E.g. I'm taking medication for..."></textarea>
+      </label>
+
+      <div class="consent">
+        <input type="checkbox" id="consent" value="agree" name="consent" required>
+        <label for="consent">I agree to be contacted for potential blood donation opportunities</label>
+      </div>  
+
+      <div class="consent">
+  <input type="checkbox" id="newsletter" name="newsletter" value="subscribe">
+  <label for="newsletter">Subscribe to our newsletter</label>
+</div>
+
+    <input type="submit" id="submit" value="Submit">
+
+    </form>
+  </body>
+</html>
